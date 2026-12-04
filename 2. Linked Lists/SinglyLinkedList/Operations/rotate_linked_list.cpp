@@ -13,7 +13,6 @@ Node* rotateRight(Node* head, int k) {
         return head;
     }
 
-    // Find length and tail node
     int len = 1;
     Node* tail = head;
     while (tail->next != nullptr) {
@@ -26,16 +25,15 @@ Node* rotateRight(Node* head, int k) {
         return head;
     }
 
-    // Connect tail to head to form a circle, then break at (len - k)
     tail->next = head;
-    Node* newTail = head;
+    Node* newtail = head;
     for (int i = 1; i < len - k; i++) {
-        newTail = newTail->next;
+        newtail = newtail->next;
     }
 
-    Node* newHead = newTail->next;
-    newTail->next = nullptr;
-    return newHead;
+    Node* newhead = newtail->next;
+    newtail->next = nullptr;
+    return newhead;
 }
 
 void printList(Node* head) {
