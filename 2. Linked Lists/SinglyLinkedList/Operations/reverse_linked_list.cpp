@@ -13,13 +13,13 @@ Node* reverseList(Node* head) {
     Node* curr = head;
 
     while (curr != nullptr) {
-        Node* nextNode = curr->next; // save next node
-        curr->next = prev;           // reverse the link
-        prev = curr;                 // move prev forward
-        curr = nextNode;             // move curr forward
+        Node* next = curr->next;
+        curr->next = prev;
+        prev = curr;
+        curr = next;
     }
 
-    return prev; // new head
+    return prev;
 }
 
 void printList(Node* head) {
