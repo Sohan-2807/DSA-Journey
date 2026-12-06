@@ -5,7 +5,7 @@
 using namespace std;
 
 // Evaluate prefix expression (Polish Notation)
-// Prefix is evaluated by scanning from RIGHT to LEFT
+// Time Complexity: O(N), Space Complexity: O(N)
 int evaluatePrefix(string exp) {
     stack<int> st;
 
