@@ -13,6 +13,8 @@ void insertEnd(Node* header, int val) {
     temp->next = new Node(val);
 }
 
+// Time Complexity: O(1)
+// Space Complexity: O(1)
 void deleteBeginning(Node* header) {
     if (header->next == nullptr) return;
     Node* toDelete = header->next;
