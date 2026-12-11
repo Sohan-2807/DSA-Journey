@@ -17,6 +17,8 @@ int partition(int arr[], int low, int high) {
 }
 
 // Recursive Quick Sort function
+// Time Complexity: O(n log n) average, O(n^2) worst case
+// Space Complexity: O(log n) for recursion stack
 void quickSort(int arr[], int low, int high) {
     if (low < high) {
         int pi = partition(arr, low, high);
@@ -42,4 +44,3 @@ int main() {
 
     return 0;
 }
-
