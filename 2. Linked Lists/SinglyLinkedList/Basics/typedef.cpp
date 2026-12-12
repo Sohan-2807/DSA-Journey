@@ -18,12 +18,14 @@ int main() {
     third.data = 30;
     third.next = NULL;
 
+    // Traverse and print the linked list
     N1 *temp = &head;
 
     while (temp != NULL) {
         cout << temp->data << " ";
         temp = temp->next;
     }
+    cout << endl;
 
     return 0;
 }
