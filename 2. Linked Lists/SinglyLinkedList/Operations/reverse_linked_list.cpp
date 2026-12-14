@@ -8,6 +8,7 @@ struct Node {
 };
 
 // Reverse the linked list by flipping next pointers (iterative)
+// Time Complexity: O(n), Space Complexity: O(1)
 Node* reverseList(Node* head) {
     Node* prev = nullptr;
     Node* curr = head;
