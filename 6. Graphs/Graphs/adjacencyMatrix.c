@@ -4,9 +4,22 @@
 #define V 4
 
 void addEdge(int adj[V][V], int u, int v, bool directed) {
+    if (u < 0 || u >= V || v < 0 || v >= V) {
+        return;
+    }
     adj[u][v] = 1;
     if (!directed) {
         adj[v][u] = 1;
+    }
+}
+
+void removeEdge(int adj[V][V], int u, int v, bool directed) {
+    if (u < 0 || u >= V || v < 0 || v >= V) {
+        return;
+    }
+    adj[u][v] = 0;
+    if (!directed) {
+        adj[v][u] = 0;
     }
 }
 
@@ -28,6 +41,10 @@ int main() {
     addEdge(adj, 1, 2, false);
     addEdge(adj, 2, 3, false);
 
+    printMatrix(adj);
+
+    removeEdge(adj, 1, 2, false);
+    printf("\nAfter removing edge (1, 2):\n");
     printMatrix(adj);
 
     return 0;
