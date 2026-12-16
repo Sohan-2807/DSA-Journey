@@ -92,6 +92,7 @@ public:
 };
 
 int main() {
+    // test priority queue operations
     PriorityQueue pq;
     pq.enqueue(10, 2);
     pq.enqueue(50, 5);
@@ -113,4 +114,3 @@ int main() {
 
     return 0;
 }
-
