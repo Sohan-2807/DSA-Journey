@@ -37,6 +37,7 @@ void printList(Node *head) {
         cout << temp->data << " ";
         temp = temp->next;
     }
+    cout << endl;
 }
 
 int main() {
@@ -50,7 +51,7 @@ int main() {
 
     insertAtEnd(head, 40);
 
-    cout << "\nAfter insertion: ";
+    cout << "After insertion: ";
     printList(head);
 
     return 0;
