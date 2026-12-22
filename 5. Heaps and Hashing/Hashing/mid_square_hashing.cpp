@@ -22,6 +22,7 @@ int main() {
         int r = mid_square_hash(keys[i]);
         int index = r;
 
+        // linear probing for collision resolution
         while (table[index] != -1) {
             index = (index + 1) % TABLE_SIZE;
         }
