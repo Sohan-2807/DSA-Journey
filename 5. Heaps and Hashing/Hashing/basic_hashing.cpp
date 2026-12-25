@@ -15,6 +15,7 @@ int main() {
         table[i] = -1;
     }
 
+    // Insert keys using linear probing for collision resolution
     for (int i = 0; i < TABLE_SIZE; i++) {
         int index = division_hash(keys[i]);
         while (table[index] != -1) {
