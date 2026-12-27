@@ -7,6 +7,7 @@ int deleteAtPosition(int arr[], int *n, int pos) {
 
     int deleted = arr[pos];
 
+    // Shift elements left to fill the gap
     for (int i = pos; i < *n - 1; i++) {
         arr[i] = arr[i + 1];
     }
