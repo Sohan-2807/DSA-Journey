@@ -15,7 +15,7 @@ void printReverseHelper(Node* curr) {
 
 void printReverse(Node* header) {
     if (header == nullptr || header->next == nullptr) {
-        cout << "Header -> NULL" << endl;
+        cout << "Header(count=0) -> NULL" << endl;
         return;
     }
     printReverseHelper(header->next);
