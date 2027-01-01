@@ -71,6 +71,7 @@ public:
 };
 
 int main() {
+    // test queue operations
     QueueLinkedList q;
     q.enqueue(100);
     q.enqueue(200);
@@ -87,4 +88,3 @@ int main() {
 
     return 0;
 }
-
